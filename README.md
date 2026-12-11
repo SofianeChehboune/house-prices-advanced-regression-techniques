@@ -1,33 +1,30 @@
 # Analyse et prédiction des prix immobiliers
 
-Application Streamlit basée sur le jeu de données Ames Housing. Elle propose une analyse exploratoire des données et une estimation du prix de vente à partir d'un pipeline Scikit-Learn entraîné.
+![Bannière du projet](static/kaggle_5407_media_housesbanner.png)
 
-## Exécution locale
+Application web interactive développée avec **Streamlit** et **Scikit-Learn** à partir du jeu de données **Ames Housing** (compétition Kaggle *House Prices: Advanced Regression Techniques*). Elle combine l'analyse exploratoire des données (EDA) et l'estimation du prix de vente (`SalePrice`) via un pipeline d'apprentissage automatique entraîné.
 
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-streamlit run app.py
-```
+![Aperçu visuel immobilier](static/header.png)
 
-## Déploiement sur Streamlit Community Cloud
+---
 
-1. Créez un dépôt GitHub et poussez tous les fichiers nécessaires : `app.py`, `requirements.txt`, `train.csv`, `house_price_pipeline.pkl` et le dossier `static`.
-2. Sur [share.streamlit.io](https://share.streamlit.io), cliquez sur **Create app**.
-3. Sélectionnez le dépôt GitHub.
-4. Configurez :
-   - Branch : `main`
-   - Main file path : `app.py`
-   - Python version : 3.11 ou 3.12
-5. Cliquez sur **Deploy**.
+## Fonctionnalités principales
 
-## Données et modèle
+- **Analyse exploratoire des données (EDA) :** inspection des variables, distributions et relations clés avec le prix de vente sur `train.csv`.
+- **Estimation interactive du prix :** saisie des caractéristiques d'un bien immobilier avec valeurs par défaut issues du jeu d'entraînement et prédiction instantanée via `house_price_pipeline.pkl`.
+- **Interface illustrée :** intégration des visuels du dossier `static/` dans l'interface Streamlit.
 
-- `train.csv` : données utilisées pour l'analyse et les valeurs par défaut des caractéristiques.
-- `house_price_pipeline.pkl` : pipeline de prédiction chargé par l'application.
-- `static/` : images affichées dans l'interface.
+---
 
-## Dépendances
+## Structure du projet
 
-Les dépendances Python sont déclarées dans `requirements.txt`.
+```text
+house-prices-advanced-regression-techniques/
+├── app.py                      # Application principale Streamlit
+├── house_price_pipeline.pkl    # Pipeline Scikit-Learn (prétraitement + modèle entraîné)
+├── requirements.txt            # Dépendances Python du projet
+├── train.csv                   # Jeu de données d'entraînement (Ames Housing)
+├── static/
+│   ├── header.png              # Visuel d'en-tête intégré dans l'application
+│   └── kaggle_5407_media_housesbanner.png  # Bannière d'illustration intégrée dans l'application
+└── README.md                   # Documentation du projet
