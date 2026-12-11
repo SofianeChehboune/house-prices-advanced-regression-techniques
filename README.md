@@ -20,11 +20,16 @@ Application web interactive développée avec **Streamlit** et **Scikit-Learn** 
 
 ```text
 house-prices-advanced-regression-techniques/
-├── app.py                      # Application principale Streamlit
-├── house_price_pipeline.pkl    # Pipeline Scikit-Learn (prétraitement + modèle entraîné)
-├── requirements.txt            # Dépendances Python du projet
-├── train.csv                   # Jeu de données d'entraînement (Ames Housing)
+├── app.py                        # Application principale Streamlit
+├── data_description.txt          # Description officielle des variables du jeu de données
+├── house_price_pipeline.pkl      # Pipeline Scikit-Learn (prétraitement + modèle entraîné)
+├── requirements.txt              # Dépendances Python du projet
+├── submission.ipynb              # Notebook de préparation et génération de soumission
+├── tutoriel_app.ipynb            # Notebook d'exploration et construction de l'application
+├── tutoriel_submission.ipynb     # Notebook tutoriel pour la soumission Kaggle
 ├── static/
-│   ├── header.png              # Visuel d'en-tête intégré dans l'application
-│   └── kaggle_5407_media_housesbanner.png  # Bannière d'illustration intégrée dans l'application
-└── README.md                   # Documentation du projet
+│   ├── header.png                # Visuel d'en-tête intégré dans l'application
+│   ├── ID.jpg                    # Visuel intégré dans l'application
+│   ├── kaggle_5407_media_housesbanner.png  # Bannière d'illustration intégrée dans l'application
+│   └── linkedin.png              # Icône / visuel LinkedIn intégré dans l'application
+└── README.md                     # Documentation du projet
